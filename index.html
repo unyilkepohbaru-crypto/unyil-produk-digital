@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b52">
+<meta name="description" content="UNYIL PRODUK DIGITAL — katalog aplikasi dan produk digital.">
+<title>UNYIL PRODUK DIGITAL</title>
+<style>
+:root{--navy:#102b52;--blue:#1769aa;--cyan:#53c8e8;--ink:#18283d;--muted:#66778d;--paper:#f4f8fc;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}.top{background:linear-gradient(120deg,#0b2347,#155d91);color:#fff;overflow:hidden}
+nav{max-width:1120px;margin:auto;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.4px}
+.mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#fff,#bfeeff);color:#12528a;display:grid;place-items:center;font-size:22px;font-weight:950;box-shadow:0 6px 20px #061c3b55}
+.brand small{display:block;font-size:10px;letter-spacing:2px;opacity:.72;font-weight:650}
+nav a.navlink{font-size:13px;opacity:.9}
+.hero{max-width:1120px;margin:auto;padding:58px 22px 76px;display:grid;grid-template-columns:1.25fr .75fr;gap:38px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#9deaff;font-weight:800}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.03;letter-spacing:-2px;margin:14px 0}
+.hero p{font-size:17px;line-height:1.7;color:#d6e9f8;max-width:580px}
+.hero-art{min-height:260px;border:1px solid #ffffff33;border-radius:30px;background:linear-gradient(145deg,#ffffff20,#ffffff08);display:grid;place-items:center;position:relative;box-shadow:0 24px 70px #061b3c55}
+.orbit{width:190px;height:190px;border-radius:50%;border:1px solid #9eeaff88;display:grid;place-items:center;box-shadow:0 0 0 22px #ffffff08,0 0 0 44px #ffffff05}
+.orbit b{font-size:62px;color:#fff;text-shadow:0 8px 24px #001b3d}
+main{max-width:1120px;margin:-28px auto 0;padding:0 22px 60px;position:relative}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 20px}
+h2{font-size:25px;margin:0;color:var(--navy)}.sectionhead p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.search{width:min(280px,100%);padding:12px 15px;border:1px solid #d8e2ed;border-radius:12px;background:#fff;font:inherit;outline:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:#fff;border:1px solid #e4ebf2;border-radius:20px;padding:22px;box-shadow:0 8px 24px #193a5a0b;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px #193a5a16}
+.symbol{width:48px;height:48px;border-radius:15px;background:#e9f6fd;color:#1769aa;display:grid;place-items:center;font-size:23px;margin-bottom:17px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:18px}.card p{color:var(--muted);font-size:14px;line-height:1.6;min-height:44px;margin:0 0 18px}
+.tag{font-size:11px;font-weight:800;color:#1769aa;background:#edf7fd;padding:6px 9px;border-radius:30px}
+.btn{display:inline-block;margin-top:17px;background:var(--navy);color:#fff;padding:10px 15px;border-radius:10px;font-size:13px;font-weight:750}
+.empty{display:none;text-align:center;padding:30px;color:var(--muted);grid-column:1/-1}
+footer{background:#0b1e39;color:#c5d3e2;padding:28px 22px;text-align:center;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:42px 22px 62px}.hero-art{min-height:190px}.orbit{width:140px;height:140px}.grid{grid-template-columns:1fr}.sectionhead{align-items:stretch;flex-direction:column}.search{width:100%}nav{padding:15px 18px}}
+</style>
+</head>
+<body>
+<header class="top">
+<nav><a class="brand" href="#"><span class="mark">U</span><span>UNYIL PRODUK DIGITAL<small>PORTAL PRODUK DIGITAL</small></span></a><a class="navlink" href="#produk">LIHAT PRODUK ↓</a></nav>
+<section class="hero"><div><div class="eyebrow">Selamat datang di portal resmi</div><h1>Produk Digital<br>Si Unyil</h1><p>Temukan aplikasi dan layanan digital dari UNYIL dalam satu tempat. Pilih produk yang ingin kamu jelajahi.</p></div><div class="hero-art"><div class="orbit"><b>U</b></div></div></section>
+</header>
+<main id="produk">
+<div class="sectionhead"><div><h2>Katalog Produk</h2><p>Jelajahi produk digital UNYIL.</p></div><input id="search" class="search" type="search" placeholder="Cari produk..." aria-label="Cari produk"></div>
+<div class="grid" id="grid">
+<article class="card" data-name="unyil asisten tiktok live assistant"><div class="symbol">◉</div><span class="tag">APLIKASI</span><h3>UNYIL ASISTEN</h3><p>Asisten untuk membantu aktivitas TikTok LIVE.</p><a class="btn" href="https://unyilkepohbaru-crypto.github.io/tiktok-live-assistant/" target="_blank" rel="noopener">Lihat produk</a></article>
+<article class="card" data-name="unyil audio unyiltube musik equalizer"><div class="symbol">♫</div><span class="tag">APLIKASI</span><h3>UNYIL AUDIO</h3><p>Aplikasi audio dan pemutar video dengan fitur equalizer.</p><a class="btn" href="https://github.com/unyilkepohbaru-crypto/unyiltube" target="_blank" rel="noopener">Lihat produk</a></article>
+<article class="card" data-name="unyil kasir pos toko"><div class="symbol">▤</div><span class="tag">APLIKASI</span><h3>UNYIL KASIR</h3><p>Aplikasi kasir untuk membantu pencatatan penjualan toko.</p><a class="btn" href="https://github.com/unyilkepohbaru-crypto/unyil-kasir" target="_blank" rel="noopener">Lihat produk</a></article>
+<article class="card" data-name="unyil invitation undangan digital"><div class="symbol">✉</div><span class="tag">LAYANAN DIGITAL</span><h3>UNYIL INVITATION</h3><p>Layanan untuk membuat undangan digital.</p><a class="btn" href="https://unyil-invitation-5a8ad.containers.snapdeploy.app" target="_blank" rel="noopener">Lihat produk</a></article>
+<div class="empty" id="empty">Produk tidak ditemukan.</div>
+</div>
+</main>
+<footer>© <span id="year"></span> UNYIL PRODUK DIGITAL · Dibuat untuk Si Unyil</footer>
+<script>
+const input=document.getElementById('search'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
+input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const show=c.dataset.name.includes(q);c.style.display=show?'':'none';if(show)count++});empty.style.display=count?'none':'block'});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
